@@ -74,20 +74,47 @@ function MapView({ source, destination, routeCoordinates }: MapViewProps) {
 
   return (
     <div className="relative h-full w-full">
-      <div className="absolute right-5 top-5 z-10 flex flex-col gap-2">
+      {/* CHANGED: top-20 — below the Ask AI button. Styled as dark glass to match app theme. */}
+      <div className="absolute right-5 top-20 z-10 flex flex-col gap-1.5">
         <button
           type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-button border border-border bg-card text-xl font-bold text-text-primary shadow-panel transition-opacity duration-200 hover:opacity-90"
           onClick={handleZoomIn}
           aria-label="Zoom in"
+          className="
+            flex h-10 w-10 items-center justify-center rounded-xl
+            border border-white/[0.1]
+            text-lg font-semibold text-white/70
+            shadow-[0_4px_16px_rgba(0,0,0,0.4)]
+            transition-all duration-150
+            hover:bg-white/[0.12] hover:text-white hover:border-white/20
+            active:scale-95
+          "
+          style={{
+            background: "rgba(13,13,18,0.82)",
+            backdropFilter: "blur(12px)",
+            WebkitBackdropFilter: "blur(12px)",
+          }}
         >
           +
         </button>
         <button
           type="button"
-          className="flex h-11 w-11 items-center justify-center rounded-button border border-border bg-card text-xl font-bold text-text-primary shadow-panel transition-opacity duration-200 hover:opacity-90"
           onClick={handleZoomOut}
           aria-label="Zoom out"
+          className="
+            flex h-10 w-10 items-center justify-center rounded-xl
+            border border-white/[0.1]
+            text-lg font-semibold text-white/70
+            shadow-[0_4px_16px_rgba(0,0,0,0.4)]
+            transition-all duration-150
+            hover:bg-white/[0.12] hover:text-white hover:border-white/20
+            active:scale-95
+          "
+          style={{
+            background: "rgba(13,13,18,0.82)",
+            backdropFilter: "blur(12px)",
+            WebkitBackdropFilter: "blur(12px)",
+          }}
         >
           −
         </button>

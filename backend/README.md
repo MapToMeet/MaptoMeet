@@ -106,3 +106,17 @@ GET /locations/current-location
 Backend
   ↓
 Map Marker
+
+
+
+3rd august 2026
+//query parser steps what is done
+Step 1 → Design your output JSON shape
+Step 2 → Write the text normalizer
+Step 3 → Build the category keyword map
+Step 4 → Build the attribute keyword map
+Step 5 → Build the intent detector
+Step 6 → Add location hint extractor
+Step 7 → Combine into parse_query() function + API endpoint
+Step 8 → Test with real examples and fix edge cases
+Step 9 → Upgrade to spaCy or LLM when needed

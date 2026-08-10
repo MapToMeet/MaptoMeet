@@ -258,43 +258,43 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
               type="button"
               onClick={openPanel}
               variant="outline"
-              className="flex h-auto w-full items-center gap-3 rounded-modal border-border bg-surface px-5 py-4 text-left shadow-panel hover:bg-surface hover:border-primary/40"
+              className="flex h-auto w-full items-center gap-3 rounded-modal border-gray-200 bg-white px-5 py-4 text-left shadow-panel hover:bg-gray-50 hover:border-primary/40"
               aria-label="Open route search"
               aria-expanded={false}
             >
               <span
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-input bg-card text-primary"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-input bg-gray-100 text-primary"
                 aria-hidden
               >
                 <SearchIcon className="h-5 w-5" />
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block text-xs font-medium text-text-secondary">
+                <span className="block text-xs font-medium text-gray-500">
                   Plan your route
                 </span>
-                <span className="mt-0.5 block truncate text-base font-normal text-text-primary">
+                <span className="mt-0.5 block truncate text-base font-normal text-gray-900">
                   {triggerLabel}
                 </span>
               </span>
-              <span className="shrink-0 text-text-secondary" aria-hidden>
+              <span className="shrink-0 text-gray-400" aria-hidden>
                 <ChevronDownIcon className="h-[18px] w-[18px]" />
               </span>
             </Button>
           ) : (
             <Card
               ref={cardRef}
-              className="relative overflow-visible rounded-modal border-border bg-surface shadow-panel"
+              className="relative overflow-visible rounded-modal border-gray-200 bg-white shadow-panel"
               role="dialog"
               aria-modal="true"
               aria-label="Route search"
               aria-expanded={true}
             >
-              <CardHeader className="flex flex-row items-center justify-between border-b border-border px-6 py-4 space-y-0">
+              <CardHeader className="flex flex-row items-center justify-between border-b border-gray-100 px-6 py-4 space-y-0">
                 <div>
-                  <CardTitle className="text-lg font-bold text-text-primary">
+                  <CardTitle className="text-lg font-bold text-gray-900">
                     Plan your route
                   </CardTitle>
-                  <p className="mt-0.5 text-sm text-text-secondary">
+                  <p className="mt-0.5 text-sm text-gray-500">
                     Pick a start point and destination
                   </p>
                 </div>
@@ -302,7 +302,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
                   type="button"
                   variant="ghost"
                   onClick={closePanel}
-                  className="flex h-9 w-9 items-center justify-center rounded-input text-text-secondary hover:bg-card hover:text-text-primary p-0"
+                  className="flex h-9 w-9 items-center justify-center rounded-input text-gray-400 hover:bg-gray-100 hover:text-gray-700 p-0"
                   aria-label="Close"
                 >
                   <CloseIcon className="h-[18px] w-[18px]" />
@@ -312,7 +312,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
               <CardContent className="space-y-3 px-6 py-5">
                 <div className="flex flex-col gap-2">
                   <label
-                    className="text-xs font-medium text-text-secondary"
+                    className="text-xs font-medium text-gray-500"
                     htmlFor="source-input"
                   >
                     From
@@ -326,7 +326,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
                       ref={sourceInputRef}
                       id="source-input"
                       placeholder="Search starting location"
-                      className="w-full rounded-input border-border bg-card py-3.5 pl-10 pr-4 text-base text-text-primary placeholder:text-text-secondary focus-visible:ring-1 focus-visible:ring-primary focus-visible:ring-offset-0 disabled:cursor-not-allowed disabled:opacity-50"
+                      className="w-full rounded-input border-gray-200 bg-gray-50 py-3.5 pl-10 pr-4 text-base text-gray-900 placeholder:text-gray-400 focus-visible:ring-1 focus-visible:ring-primary focus-visible:ring-offset-0 disabled:cursor-not-allowed disabled:opacity-50"
                       value={sourceQuery}
                       onChange={handleSourceChange}
                       onFocus={() => setActiveField("source")}
@@ -344,7 +344,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
 
                 <div className="flex flex-col gap-2">
                   <label
-                    className="text-xs font-medium text-text-secondary"
+                    className="text-xs font-medium text-gray-500"
                     htmlFor="destination-input"
                   >
                     To
@@ -358,7 +358,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
                       ref={destinationInputRef}
                       id="destination-input"
                       placeholder="Search destination"
-                      className="w-full rounded-input border-border bg-card py-3.5 pl-10 pr-4 text-base text-text-primary placeholder:text-text-secondary focus-visible:ring-1 focus-visible:ring-primary focus-visible:ring-offset-0 disabled:cursor-not-allowed disabled:opacity-50"
+                      className="w-full rounded-input border-gray-200 bg-gray-50 py-3.5 pl-10 pr-4 text-base text-gray-900 placeholder:text-gray-400 focus-visible:ring-1 focus-visible:ring-primary focus-visible:ring-offset-0 disabled:cursor-not-allowed disabled:opacity-50"
                       value={destinationQuery}
                       onChange={handleDestinationChange}
                       onFocus={() => setActiveField("destination")}
@@ -375,10 +375,10 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
                 </div>
               </CardContent>
 
-              <div className="flex flex-wrap items-center justify-between gap-4 border-t border-border px-6 py-4">
+              <div className="flex flex-wrap items-center justify-between gap-4 border-t border-gray-100 px-6 py-4">
                 <div className="flex flex-col gap-2">
                   <label
-                    className="text-xs font-medium text-text-secondary"
+                    className="text-xs font-medium text-gray-500"
                     htmlFor="profile-select"
                   >
                     Travel mode
@@ -390,11 +390,11 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
                   >
                     <SelectTrigger
                       id="profile-select"
-                      className="min-w-[140px] cursor-pointer rounded-button border-border bg-card px-4 py-2.5 text-sm text-text-primary hover:border-primary/50"
+                      className="min-w-[140px] cursor-pointer rounded-button border-gray-200 bg-gray-50 px-4 py-2.5 text-sm text-gray-900 hover:border-primary/50"
                     >
                       <SelectValue placeholder="Select mode" />
                     </SelectTrigger>
-                    <SelectContent className="bg-card border-border text-text-primary">
+                    <SelectContent className="bg-white border-gray-200 text-gray-900">
                       <SelectItem value="driving">Driving</SelectItem>
                       <SelectItem value="walking">Walking</SelectItem>
                       <SelectItem value="cycling">Cycling</SelectItem>
@@ -404,7 +404,7 @@ function SearchPanel({ onRouteReady, onRouteClear }: SearchPanelProps) {
 
                 <Button
                   type="button"
-                  className="rounded-button bg-primary px-8 py-3 text-sm font-medium text-text-primary transition-opacity duration-200 hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-45"
+                  className="rounded-button bg-primary px-8 py-3 text-sm font-medium text-white transition-opacity duration-200 hover:opacity-90 disabled:cursor-not-allowed disabled:opacity-45"
                   onClick={handleSubmit}
                   disabled={!canSubmit}
                 >
