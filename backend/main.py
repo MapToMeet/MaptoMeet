@@ -1,4 +1,5 @@
 from app.config.config import settings
+from app.routes.ai_routes import router as ai_router
 from app.database.supabase_client import supabase
 from app.routes.auth_routes import router as auth_router
 from app.routes.current_location_routes import (
@@ -25,6 +26,8 @@ app.include_router(
     tags=["Current Location"],
 )
 app.include_router(auth_router)
+
+app.include_router(ai_router)
 
 
 @app.get("/")

@@ -20,3 +20,8 @@ build/
 
 # OS
 .DS_Store
+
+# BERT — trained model is ~440MB, never commit to git
+app/services/bert_model/
+app/services/bert_training/checkpoints/
+app/services/bert_training/logs/
